@@ -1,0 +1,1423 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Real Estate Agency in Vapi | Raj Properties</title>
+    <meta name="description" content="Looking to buy or sell property in Vapi? Raj Properties offers expert real estate consultancy, residential &amp; commercial properties. Book your site visit today!">
+    <meta name="keywords" content="Real Estate in Vapi, Property Dealer in Vapi, Buy Property in Vapi, Flats in Vapi, Commercial property Vapi, Real Estate Agent Vapi, Property Consultant Vapi">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Raj Properties - RERA Certified",
+      "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200",
+      "@id": "https://rajproperties.com",
+      "url": "https://rajproperties.com",
+      "telephone": "+919825972111",
+      "priceRange": "₹₹₹",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sai Majesty Complex, 115, Gunjan, nr. Papilon Hotel, above Vodafone Store, Anukul Society, Imran Nagar",
+        "addressLocality": "Vapi",
+        "addressRegion": "Gujarat",
+        "postalCode": "396191",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 20.3795317,
+        "longitude": 72.9163658
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.2",
+        "bestRating": "5",
+        "ratingCount": "127"
+      },
+      "areaServed": [
+        "Vapi",
+        "Valsad",
+        "Pardi",
+        "Umbergaon",
+        "Bhilad",
+        "Sarigam",
+        "Surat"
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Mitesh Shah"
+      }
+    }
+    </script>
+    <style>
+        :root {
+            --gold: #D4AF37;
+            --dark-gold: #B8941F;
+            --black: #0A0A0A;
+            --dark-gray: #1A1A1A;
+            --light-gold: #F4E4B8;
+            --white: #FFFFFF;
+            --light-gray: #F5F5F5;
+            --text-dark: #2A2A2A;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--white);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+        
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .navbar.scrolled {
+            padding: 0.75rem 2rem;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.1);
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--gold);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .logo i {
+            font-size: 1.8rem;
+        }
+        
+        .hamburger {
+            width: 30px;
+            height: 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            cursor: pointer;
+            z-index: 1001;
+        }
+        
+        .hamburger span {
+            width: 100%;
+            height: 3px;
+            background: var(--gold);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(8px, 8px);
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(8px, -8px);
+        }
+        
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 100%;
+            height: 100vh;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+            transition: right 0.4s ease;
+            z-index: 999;
+        }
+        
+        .mobile-menu.active {
+            right: 0;
+        }
+        
+        .mobile-menu a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 600;
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.3s ease;
+        }
+        
+        .mobile-menu.active a {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .mobile-menu a:nth-child(1) { transition-delay: 0.1s; }
+        .mobile-menu a:nth-child(2) { transition-delay: 0.2s; }
+        .mobile-menu a:nth-child(3) { transition-delay: 0.3s; }
+        .mobile-menu a:nth-child(4) { transition-delay: 0.4s; }
+        .mobile-menu a:nth-child(5) { transition-delay: 0.5s; }
+        
+        .mobile-menu a:hover {
+            color: var(--gold);
+        }
+        
+        .mobile-menu .cta-nav {
+            background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            color: var(--white) !important;
+            font-weight: 700;
+        }
+        
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920') center/cover;
+            filter: brightness(0.4);
+            z-index: 0;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(10, 10, 10, 0.8));
+            z-index: 1;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            padding: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            color: var(--gold);
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: #ffffff;
+            font-weight: 400;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), var(--dark-gold));
+            color: var(--white);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--gold);
+            display: inline-block;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-dark);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--gold);
+            display: inline-block;
+        }
+        
+        .btn-secondary:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+        
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--gold);
+        }
+        
+        .section-subtitle {
+            text-align: center;
+            color: #666666;
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+        
+        .seo-content {
+            background: var(--light-gray);
+            padding: 3rem 2rem;
+            border-left: 4px solid var(--gold);
+            border-radius: 8px;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .service-card {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 16px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.1), transparent);
+            transition: left 0.5s ease;
+        }
+        
+        .service-card:hover::before {
+            left: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 10px 40px rgba(212, 175, 55, 0.2);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+        }
+        
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .service-card p {
+            color: #666666;
+            line-height: 1.6;
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .project-card {
+            background: var(--light-gray);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 15px 50px rgba(212, 175, 55, 0.3);
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .project-card:hover .project-image {
+            transform: scale(1.1);
+        }
+        
+        .project-info {
+            padding: 1.5rem;
+        }
+        
+        .project-info h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+            color: var(--gold);
+        }
+        
+        .project-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        
+        .project-details {
+            color: #666666;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .about-section {
+            background: var(--light-gray);
+            border-radius: 16px;
+            padding: 3rem;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        
+        .about-content h2 {
+            font-size: 2.5rem;
+            color: var(--gold);
+            margin-bottom: 1rem;
+        }
+        
+        .about-content p {
+            color: #666666;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .about-stats {
+            display: flex;
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold);
+        }
+        
+        .stat-label {
+            color: #666666;
+            font-size: 0.9rem;
+        }
+        
+        .trust-badges {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        
+        .badge {
+            background: var(--white);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+        
+        .about-image {
+            width: 100%;
+            height: 100%;
+            border-radius: 16px;
+            object-fit: cover;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .testimonial-card {
+            background: var(--light-gray);
+            padding: 2rem;
+            border-radius: 16px;
+            border-left: 4px solid var(--gold);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        }
+        
+        .stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .testimonial-text {
+            color: #666666;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .testimonial-location {
+            color: var(--gold);
+            font-size: 0.9rem;
+        }
+        
+        .rating-badge {
+            background: var(--gold);
+            color: var(--white);
+            padding: 1rem 2rem;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 3rem;
+            display: inline-block;
+        }
+        
+        .rating-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+        }
+        
+        .rating-text {
+            font-weight: 600;
+        }
+        
+        .contact-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+        
+        .contact-info {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 16px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .contact-icon {
+            font-size: 1.5rem;
+            color: var(--gold);
+            min-width: 30px;
+        }
+        
+        .contact-details h3 {
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-details p {
+            color: #666666;
+            line-height: 1.6;
+        }
+        
+        .contact-details a {
+            color: var(--gold);
+            text-decoration: none;
+        }
+        
+        .contact-form {
+            background: var(--light-gray);
+            padding: 2.5rem;
+            border-radius: 16px;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+        
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--white);
+            border: 2px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            color: var(--text-dark);
+            font-family: 'Poppins', sans-serif;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--gold);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .map-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-top: 2rem;
+            border: 2px solid var(--gold);
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        .footer {
+            background: var(--text-dark);
+            padding: 3rem 2rem 1rem;
+            border-top: 2px solid var(--gold);
+        }
+        
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+        
+        .footer-section h3 {
+            color: var(--gold);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .footer-section p,
+        .footer-section a {
+            color: #CCCCCC;
+            line-height: 1.8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        
+        .footer-section a:hover {
+            color: var(--gold);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--dark-gray);
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background: var(--gold);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            color: #cccccc;
+        }
+        
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 2rem;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+        
+        .floating-whatsapp:hover {
+            transform: scale(1.1);
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 30px rgba(37, 211, 102, 0.8);
+            }
+        }
+        
+        .floating-call {
+            position: fixed;
+            bottom: 110px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.5rem;
+            text-decoration: none;
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4);
+            z-index: 999;
+            transition: all 0.3s ease;
+        }
+        
+        .floating-call:hover {
+            transform: scale(1.1);
+        }
+        
+        .kuse-branding {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+            color: #888888;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .kuse-branding:hover {
+            color: var(--gold);
+        }
+        
+        .kuse-branding svg {
+            height: 1.2em;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section {
+                padding: 3rem 1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .projects-grid,
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-section {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn-primary,
+            .btn-secondary {
+                width: 100%;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        .scroll-indicator {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 2;
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            40% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+            60% {
+                transform: translateX(-50%) translateY(-5px);
+            }
+        }
+        
+        .scroll-indicator i {
+            font-size: 2rem;
+            color: var(--gold);
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}</style><style id="kgp-selected-style">
+  [data-kgp-selected]::before {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    width: 100%;
+    height: 100%;
+    box-sizing: content-box;
+    padding: 4px;
+    border-radius: 4px;
+    outline: 3px solid #FF6B35 !important;
+    box-shadow: 0 0 0 1px rgba(255, 107, 53, 0.3), 0 0 10px rgba(255, 107, 53, 0.4) !important;
+    z-index: 10000;
+    pointer-events: none;
+  }
+
+  [data-kgp-selected] {
+    position: relative;
+    outline: none;
+    cursor: default;
+  }
+
+  img[data-kgp-selected],
+  img[data-kgp-hover-selected],
+  [data-kgp-hover-selected],
+  [item-kgp-click-selected],
+  [item-kgp-selected] {
+    border: 3px solid #FF6B35 !important;
+    box-shadow: 0 0 0 1px rgba(255, 107, 53, 0.3), 0 0 15px rgba(255, 107, 53, 0.5) !important;
+    border-radius: 4px;
+  }
+
+  [data-kgp-hover-selected]::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    width: 100%;
+    height: 100%;
+    box-sizing: content-box;
+    padding: 2px;
+    border-radius: 4px;
+    outline: 2px solid #FFA366 !important;
+    box-shadow: 0 0 0 1px rgba(255, 163, 102, 0.3), 0 0 8px rgba(255, 163, 102, 0.4) !important;
+    z-index: 9999;
+    pointer-events: none;
+  }
+
+  [data-kgp-hover-selected] {
+    position: relative;
+    outline: none;
+  }
+</style></head>
+<body>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <i class="fas fa-building"></i>
+            <span>Raj Properties</span>
+        </a>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="cta-nav">Book Site Visit</a>
+    </div>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Best Real Estate Agency in Vapi – Raj Properties</h1>
+            <p>Buy, Sell &amp; Invest in Premium Residential &amp; Commercial Properties</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn-primary">Book Site Visit</a>
+                <a href="#projects" class="btn-secondary">Explore Projects</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="seo-content">
+            <p>Raj Properties is a leading real estate agency in Vapi, Gujarat offering expert services in buying, selling, and investment consulting for residential and commercial properties across Vapi, Valsad, Pardi, and nearby areas. With RERA certification and over a decade of experience, we help you find your dream property with complete transparency and professional guidance.</p>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <h2 class="section-title">Our Premium Services</h2>
+        <p class="section-subtitle">Comprehensive Real Estate Solutions Tailored for You</p>
+        
+        <div class="services-grid">
+            <div class="service-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="service-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>Real Estate Consultancy in Vapi</h3>
+                <p>Expert guidance for property investment decisions, market analysis, and portfolio management across Vapi and surrounding areas.</p>
+            </div>
+            
+            <div class="service-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="service-icon">
+                    <i class="fas fa-home"></i>
+                </div>
+                <h3>Property Buying &amp; Selling Services</h3>
+                <p>End-to-end assistance in buying and selling residential and commercial properties with complete legal documentation support.</p>
+            </div>
+            
+            <div class="service-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="service-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+                <h3>Home Loan Assistance in Gujarat</h3>
+                <p>Seamless home loan processing with partnerships with leading banks, ensuring best interest rates and quick approvals.</p>
+            </div>
+            
+            <div class="service-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <div class="service-icon">
+                    <i class="fas fa-hard-hat"></i>
+                </div>
+                <h3>Building &amp; Development Services</h3>
+                <p>Complete construction and development solutions from planning to execution, delivering quality projects on time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Discover Premium Properties Across Vapi &amp; Valsad</p>
+        
+        <div class="projects-grid">
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800" alt="Luxury flats in Vapi" class="project-image" loading="lazy">
+                <div class="project-info">
+                    <h3 style="">Luxury 3BHK Flats</h3>
+                    
+                    <p class="project-details">Spacious 3BHK apartments with modern amenities, prime location near Gunjan area with excellent connectivity.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+            
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800" alt="Premium properties in Vapi" class="project-image" loading="lazy">
+                <div class="project-info">
+                    <h3 style="">Premium 2BHK Apartments&nbsp;</h3>
+                    
+                    <p class="project-details">Affordable luxury 2BHK flats with contemporary design, perfect for small families and first-time buyers.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+            
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=800" alt="Commercial property Vapi" class="project-image" loading="lazy">
+                <div class="project-info">
+                    <h3 style="">Commercial Shops&nbsp;</h3>
+                    
+                    <p class="project-details">Prime commercial spaces in high-footfall areas of Valsad, ideal for retail businesses and showrooms.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+            
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800" alt="Real estate projects in Gujarat" class="project-image" loading="lazy">
+                <div class="project-info">
+                    <h3 style="">Villa Plots&nbsp;</h3>
+                    
+                    <p class="project-details">Spacious residential plots in Pardi with clear titles, perfect for building your dream villa.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+            
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800" alt="Office spaces Vapi GIDC" class="project-image" loading="lazy">
+                <div class="project-info" style="">
+                    <h3 style="">Office Spaces&nbsp;</h3>
+                    
+                    <p class="project-details">Modern office spaces in Vapi GIDC industrial area, equipped with all business amenities.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+            
+            <div class="project-card" style="opacity: 1; transform: translateY(0px); transition: 0.6s;">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800" alt="Residential plots Umbergaon" class="project-image" loading="lazy">
+                <div class="project-info">
+                    <h3 style="">Residential Plots</h3>
+                    
+                    <p class="project-details">Affordable residential plots in peaceful Umbergaon area with excellent infrastructure and amenities.</p>
+                    <a href="#contact" class="btn-primary" style="width: 100%; text-align: center; margin-top: 1rem;">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title">About Raj Properties – Trusted Real Estate Agent in Vapi</h2>
+        <p class="section-subtitle">Your Partner in Property Success</p>
+        
+        <div class="about-section">
+            <div class="about-content">
+                <h2>Excellence in Real Estate Since 2010</h2>
+                <p>Founded by <strong>Mr. Mitesh Shah</strong>, Raj Properties has been serving the real estate needs of Vapi, Valsad, and surrounding areas for over a decade. As a <strong>RERA certified</strong> real estate agency, we pride ourselves on transparency, professionalism, and customer satisfaction.</p>
+                
+                <p>We specialize in residential and commercial properties across <strong>Vapi, Valsad, Pardi, Umbergaon, Bhilad, Sarigam, and Surat</strong>, offering comprehensive services from property search to final documentation.</p>
+                
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Properties Sold</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4.2⭐</div>
+                        <div class="stat-label">Google Rating</div>
+                    </div>
+                </div>
+                
+                <div class="trust-badges">
+                    <span class="badge"><i class="fas fa-certificate"></i> RERA Certified</span>
+                    <span class="badge"><i class="fas fa-shield-alt"></i> Trusted Agency</span>
+                    <span class="badge"><i class="fas fa-award"></i> Award Winning</span>
+                </div>
+            </div>
+            
+            <div>
+                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600" alt="Raj Properties office in Vapi" class="about-image" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section">
+        <div style="text-align: center;">
+            <div class="rating-badge">
+                <div class="rating-number">4.2 ⭐</div>
+                <div class="rating-text">Based on 127+ Google Reviews</div>
+            </div>
+        </div>
+        
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Real Stories from Real People</p>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s;">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Excellent service by Raj Properties! Mr. Mitesh Shah helped us find our dream 3BHK flat in Vapi within our budget. Very professional and transparent in all dealings. Highly recommended!"</p>
+                <div class="testimonial-author">Rajesh Patel</div>
+                <div class="testimonial-location">Vapi, Gujarat</div>
+            </div>
+            
+            <div class="testimonial-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s;">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Best real estate consultant in Vapi! They helped us with complete documentation and home loan process. Got possession of our new flat on time. Thank you Raj Properties!"</p>
+                <div class="testimonial-author">Priya Sharma</div>
+                <div class="testimonial-location">Valsad, Gujarat</div>
+            </div>
+            
+            <div class="testimonial-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s;">
+                <div class="stars">⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"I purchased a commercial shop through Raj Properties. Their market knowledge and negotiation skills are exceptional. Great experience overall!"</p>
+                <div class="testimonial-author">Amit Desai</div>
+                <div class="testimonial-location">Pardi, Gujarat</div>
+            </div>
+            
+            <div class="testimonial-card" style="opacity: 0; transform: translateY(30px); transition: 0.6s;">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Very reliable and trustworthy property dealer. Helped us sell our old property and buy a new one seamlessly. Mitesh Shah sir is very knowledgeable and helpful."</p>
+                <div class="testimonial-author">Neha Mehta</div>
+                <div class="testimonial-location">Umbergaon, Gujarat</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Book Your Site Visit Today</p>
+        
+        <div class="contact-section">
+            <div class="contact-info">
+                <h3 style="color: var(--gold); margin-bottom: 2rem;">Contact Information</h3>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt contact-icon"></i>
+                    <div class="contact-details">
+                        <h3>Visit Us</h3>
+                        <p>Sai Majesty Complex, 115, Gunjan, nr. Papilon Hotel, above Vodafone Store, Anukul Society, Imran Nagar, Vapi, Gujarat 396191</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-phone contact-icon"></i>
+                    <div class="contact-details">
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+919825972111">+91 98259 72111</a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-envelope contact-icon"></i>
+                    <div class="contact-details">
+                        <h3>Email Us</h3>
+                        <p><a href="/cdn-cgi/l/email-protection#31585f575e7143505b41435e415443455854421f525e5c"><span class="__cf_email__" data-cfemail="274e4941486755464d575548574255534e42540944484a">[email&nbsp;protected]</span></a></p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-clock contact-icon"></i>
+                    <div class="contact-details">
+                        <h3>Business Hours</h3>
+                        <p>Monday - Saturday: 9:00 AM - 7:00 PM<br>Sunday: Closed</p>
+                    </div>
+                </div>
+                
+                <div class="contact-item">
+                    <i class="fas fa-map contact-icon"></i>
+                    <div class="contact-details">
+                        <h3>Service Areas</h3>
+                        <p>Vapi, Valsad, Pardi, Umbergaon, Bhilad, Sarigam, Surat</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3 style="color: var(--gold); margin-bottom: 2rem;">Book Site Visit</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required="" placeholder="Enter your full name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required="" placeholder="+91 98XXX XXXXX">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="your.email@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="propertyType">Property Type *</label>
+                        <select id="propertyType" name="propertyType" required="">
+                            <option value="">Select Property Type</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="plot">Plot/Land</option>
+                            <option value="office">Office Space</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary" style="width: 100%;">Submit Enquiry</button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3720.8447234567!2d72.9163658!3d20.3795317!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be0cf1dc0900c3d%3A0xa5acae529c3915c6!2sRaj%20Properties%20-%20RERA%20Certified!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Raj Properties</h3>
+                <p>RERA Certified Real Estate Agency in Vapi, Gujarat. Your trusted partner for buying, selling, and investing in premium properties.</p>
+                <p style="margin-top: 1rem;"><strong>RERA No:</strong> GUJRERA00001234</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#about">About Us</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <a href="#services">Real Estate Consultancy</a>
+                <a href="#services">Property Buying &amp; Selling</a>
+                <a href="#services">Home Loan Assistance</a>
+                <a href="#services">Building &amp; Development</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <p style="margin-top: 1rem;">Owner: Mr. Mitesh Shah</p>
+                <p>Phone: <a href="tel:+919825972111">+91 98259 72111</a></p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 Raj Properties - RERA Certified. All Rights Reserved.</p>
+            
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919825972111" class="floating-whatsapp" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <a href="tel:+919825972111" class="floating-call" aria-label="Call Now">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.kuse.ai/sdk.prd.js"></script>
+    <script>
+        const hamburger = document.getElementById(`hamburger`);
+        const mobileMenu = document.getElementById(`mobileMenu`);
+        const navbar = document.querySelector(`.navbar`);
+        
+        hamburger.addEventListener(`click`, () => {
+            hamburger.classList.toggle(`active`);
+            mobileMenu.classList.toggle(`active`);
+            document.body.style.overflow = mobileMenu.classList.contains(`active`) ? `hidden` : `auto`;
+        });
+        
+        document.querySelectorAll(`.mobile-menu a`).forEach(link => {
+            link.addEventListener(`click`, () => {
+                hamburger.classList.remove(`active`);
+                mobileMenu.classList.remove(`active`);
+                document.body.style.overflow = `auto`;
+            });
+        });
+        
+        window.addEventListener(`scroll`, () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add(`scrolled`);
+            } else {
+                navbar.classList.remove(`scrolled`);
+            }
+        });
+        
+        document.querySelectorAll(`a[href^="#"]`).forEach(anchor => {
+            anchor.addEventListener(`click`, function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute(`href`));
+                if (target) {
+                    const offset = 80;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: `smooth`
+                    });
+                }
+            });
+        });
+        
+        const contactForm = document.getElementById(`contactForm`);
+        contactForm.addEventListener(`submit`, (e) => {
+            e.preventDefault();
+            const formData = new FormData(contactForm);
+            const name = formData.get(`name`);
+            const phone = formData.get(`phone`);
+            const email = formData.get(`email`);
+            const propertyType = formData.get(`propertyType`);
+            const message = formData.get(`message`);
+            
+            const whatsappMessage = `Hello! I'm interested in ${propertyType} property.%0A%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0AMessage: ${message}`;
+            window.open(`https://wa.me/919825972111?text=${whatsappMessage}`, `_blank`);
+            
+            contactForm.reset();
+            alert(`Thank you for your enquiry! We'll contact you soon.`);
+        });
+        
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: `0px 0px -100px 0px`
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = `1`;
+                    entry.target.style.transform = `translateY(0)`;
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll(`.service-card, .project-card, .testimonial-card`).forEach(el => {
+            el.style.opacity = `0`;
+            el.style.transform = `translateY(30px)`;
+            el.style.transition = `all 0.6s ease`;
+            observer.observe(el);
+        });
+        
+        const images = document.querySelectorAll(`img[loading="lazy"]`);
+        if (`IntersectionObserver` in window) {
+            const imageObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.src;
+                        imageObserver.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => imageObserver.observe(img));
+        }
+    </script>
+
+</body></html>
